@@ -16,24 +16,27 @@
     <a href="index.html">本線版（配色A）</a>
   </header>
   <main>
-    <div class="scene">
+    <div class="scene room-scene">
       <svg viewBox="0 0 640 344" aria-hidden="true" focusable="false">
+        <rect class="room-floor" y="253" width="640" height="91"/>
+        <path class="room-seam" d="M0 253h640"/>
         <g class="object object-desk">
-          <path class="surface" d="M112 93h96v18h-96z"/>
-          <path d="M121 111v28m78-28v28"/>
+          <path class="surface" d="M257 190h299l20 22H237z"/>
+          <path d="M249 212v12h315v-12m-298 12v60h14v-60m253 0v60h14v-60"/>
         </g>
         <g class="object object-shelf">
-          <rect class="surface" x="449" y="78" width="62" height="62" rx="2"/>
-          <path d="M449 109h62m-50 0V88h10v21m11 0V92h13v17m-33 31v-20h27v20"/>
+          <rect class="surface" x="56" y="104" width="143" height="174" rx="2"/>
+          <path d="M56 183h143m-143 83h143"/>
+          <path d="M73 183v-50h15v50m0 0v-44h14v44m16 0v-36h59v36m-103 83v-45h52v45m14 0v-61h14v61m0 0v-53h15v53m0 0v-42h13v42"/>
         </g>
         <g class="object object-notebook">
-          <path class="surface" d="M115 254q23-10 45 0 22-10 45 0v42q-23-9-45 0-22-9-45 0z"/>
-          <path d="M160 254v42m-34-32 22 2m-22 9 22 2m24-11 22-2m-22 13 22-2"/>
+          <path class="surface" d="M278 156q30-10 61 0 30-10 61 0l9 31q-35-9-70 0-35-9-70 0z"/>
+          <path d="M339 156v31m-49-23q17-3 35 2m28 0q17-5 35-2"/>
         </g>
         <g class="object object-lamp">
-          <path class="lamp-light" d="m462 273-18 25h72l-18-25z"/>
-          <path class="surface lamp-shade" d="m469 250-12 23h46l-12-23z"/>
-          <path d="M480 273v22m-16 0h32"/>
+          <path class="lamp-light" d="M466 122h42l47 78h-131z"/>
+          <path class="surface lamp-shade" d="M472 94h30l19 28h-67z"/>
+          <path d="M487 122v55m-27 7q1-7 10-7h34q9 0 10 7z"/>
         </g>
       </svg>
       <button class="spot spot-desk" type="button" aria-controls="record" aria-expanded="false">実験机</button>
@@ -49,7 +52,7 @@
     </div>
 
     <section class="panel" id="record" aria-labelledby="record-title" hidden>
-      <h2 id="record-title">Wakayama AR Photo</h2>
+      <h2 id="record-title">制作記録</h2>
       <p><strong>発想のきっかけ：</strong>大阪・御堂筋のイルミネーションは「写真撮影→SNS投稿→拡散→来訪」の流れが自然に生まれています。対してけやき大通りは、点灯していても人通りがほぼありません。せめて写真撮影やSNS映えだけでも生み出せないか、と考えました。</p>
       <p><strong>工夫：</strong>限られた時間では「木を読み込むと3Dオブジェクトが出現」「位置情報でオブジェクトが変わる」といった機能は実装できませんでした。代わりにマーカーにイラストを採用し、将来は企業や周辺飲食店のロゴを読み取ると装飾が足されるような、拡張の余地を残しました。</p>
     </section>
