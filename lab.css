@@ -146,3 +146,16 @@ button { font: inherit; cursor: pointer; }
   .scene .object { transform: none !important; }
   .panel:not([hidden]) { animation: none; }
 }
+
+/* The hit areas follow the same coordinate proportions as the room SVG. */
+.room-floor { fill: var(--line); opacity: .28; }
+.room-seam { fill: none; stroke: var(--line); stroke-width: 2; }
+.room-scene .object { stroke-width: 2.5; }
+.room-scene .spot { left: var(--x); top: var(--y); width: var(--w); height: var(--h); }
+.room-scene .spot-shelf { --x: 7%; --y: 21%; --w: 26%; --h: 63%; }
+.room-scene .spot-desk {
+  --x: 36%; --y: 55%; --w: 56%; --h: 30%;
+  padding-top: 5%;
+}
+.room-scene .spot-notebook { --x: 41%; --y: 30%; --w: 24%; --h: 25%; }
+.room-scene .spot-lamp { --x: 66%; --y: 16%; --w: 22%; --h: 39%; }
